@@ -438,13 +438,17 @@
         "uuid": "8fd9918c-8ef9-4f90-946d-fff3f4a7c007"
       }
     ],
-    "used_designators": "#PWR11-12,#PWR14,#PWR22,#PWR38,C9-12,J2,Y1-2",
+    "used_designators": "#PWR1-25,#PWR38,BT1,C1-16,D1-71,F1,J1-5,R1-13,R16-22,U1-3,Y1-2",
     "variants": []
   },
   "sheets": [
     [
       "8fd9918c-8ef9-4f90-946d-fff3f4a7c007",
       "clock_v2"
+    ],
+    [
+      "a61d2e26-d31f-480e-91d5-bdf32e32eedb",
+      "LED Matrix"
     ]
   ],
   "text_variables": {},
