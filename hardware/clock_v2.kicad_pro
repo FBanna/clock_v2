@@ -380,12 +380,36 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "pihut",
+          "name": "pihut",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "src",
+          "name": "src",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -438,7 +462,7 @@
         "uuid": "8fd9918c-8ef9-4f90-946d-fff3f4a7c007"
       }
     ],
-    "used_designators": "#PWR1-25,#PWR38,BT1,C1-16,D1-71,F1,J1-5,R1-13,R16-22,U1-3,Y1-2",
+    "used_designators": "#PWR1-25,#PWR38,BT1,C1-16,D1-71,F1,J1-5,R1-13,R16-23,U1-3,Y1-3",
     "variants": []
   },
   "sheets": [

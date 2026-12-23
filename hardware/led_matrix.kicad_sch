@@ -340,7 +340,7 @@
 	)
 	(rectangle
 		(start 16.51 25.4)
-		(end 45.72 35.56)
+		(end 48.26 34.29)
 		(stroke
 			(width 0)
 			(type default)
@@ -370,17 +370,17 @@
 		)
 		(uuid "2861cf7c-0967-43f8-a160-c5e19c585b89")
 	)
-	(text "Not optimal but ok"
+	(text "COLON"
 		(exclude_from_sim no)
-		(at 24.638 16.256 0)
+		(at 197.104 116.332 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "2bf51dc3-aaba-4daa-8e07-ec2504ca5b39")
+		(uuid "aa075dd0-8a88-4687-8182-cce54b3953ae")
 	)
-	(text "R = V/I\n3.3 - 2.1 = R * (20mA)\n= 60 ohm"
+	(text "R = V/I\n3.3 - 2.1 = R * (20mA) / 2\n= 30 ohm"
 		(exclude_from_sim no)
 		(at 18.288 30.48 0)
 		(effects
@@ -488,10 +488,22 @@
 		(uuid "44e58ed0-b468-4c5e-8d08-003eb34352a4")
 	)
 	(junction
+		(at 199.39 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4877971d-6791-4d04-b695-5af80c375dce")
+	)
+	(junction
 		(at 127 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e22fb06-692e-4c4a-b678-5e08767fc8f0")
+	)
+	(junction
+		(at 199.39 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ff4a616-147b-4572-aa9d-c24100caccda")
 	)
 	(junction
 		(at 182.88 101.6)
@@ -632,6 +644,18 @@
 		(uuid "aa43225d-1853-4ad7-a5ab-54c0accda079")
 	)
 	(junction
+		(at 196.85 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae121029-c649-4b6a-9ecb-fa82cc662dce")
+	)
+	(junction
+		(at 196.85 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b40f7bd5-5bb5-4910-9c1f-6c45e91777e7")
+	)
+	(junction
 		(at 147.32 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -672,6 +696,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c46d8d24-2369-4ed1-a5a7-d0c96a1f3c02")
+	)
+	(junction
+		(at 107.95 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8d23f8a-ae47-4a3d-8173-ad1b9425fa58")
 	)
 	(junction
 		(at 129.54 116.84)
@@ -873,6 +903,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 132.08) (xy 199.39 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d2a805-f131-41f3-8fcf-4ff7f66d0f64")
+	)
+	(wire
+		(pts
 			(xy 127 96.52) (xy 144.78 96.52)
 		)
 		(stroke
@@ -913,7 +953,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 66.04) (xy 113.03 66.04)
+			(xy 99.06 66.04) (xy 113.03 66.04)
 		)
 		(stroke
 			(width 0)
@@ -950,6 +990,16 @@
 			(type default)
 		)
 		(uuid "21a126f5-6ce9-43c6-a7dc-9295878cf50b")
+	)
+	(wire
+		(pts
+			(xy 107.95 161.29) (xy 199.39 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29d9053c-0c4a-43a6-a899-ac7414949ebb")
 	)
 	(wire
 		(pts
@@ -1133,7 +1183,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 127) (xy 127 127)
+			(xy 99.06 127) (xy 127 127)
 		)
 		(stroke
 			(width 0)
@@ -1160,6 +1210,16 @@
 			(type default)
 		)
 		(uuid "49302b2d-a425-4c76-ae90-062dc7a87451")
+	)
+	(wire
+		(pts
+			(xy 199.39 147.32) (xy 199.39 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a1c9d6a-d0ff-4e48-81c5-3c82f2bb34bc")
 	)
 	(wire
 		(pts
@@ -1233,7 +1293,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 96.52) (xy 127 96.52)
+			(xy 99.06 96.52) (xy 107.95 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1303,7 +1363,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 50.8) (xy 115.57 50.8)
+			(xy 99.06 50.8) (xy 115.57 50.8)
 		)
 		(stroke
 			(width 0)
@@ -1343,6 +1403,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 96.52) (xy 127 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e57640-3406-4746-8e0e-8d18671acc48")
+	)
+	(wire
+		(pts
 			(xy 144.78 81.28) (xy 162.56 81.28)
 		)
 		(stroke
@@ -1373,7 +1443,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 127) (xy 194.31 127)
+			(xy 180.34 127) (xy 196.85 127)
 		)
 		(stroke
 			(width 0)
@@ -1383,7 +1453,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 142.24) (xy 127 142.24)
+			(xy 99.06 142.24) (xy 127 142.24)
 		)
 		(stroke
 			(width 0)
@@ -1523,6 +1593,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 120.65) (xy 199.39 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c7699b3-0ec8-43b8-8f42-2c5f41ca7d7d")
+	)
+	(wire
+		(pts
 			(xy 144.78 147.32) (xy 147.32 147.32)
 		)
 		(stroke
@@ -1563,6 +1643,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 127) (xy 212.09 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7008739-78ac-428e-bce3-5b1071e384bb")
+	)
+	(wire
+		(pts
 			(xy 147.32 71.12) (xy 147.32 86.36)
 		)
 		(stroke
@@ -1583,7 +1673,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 81.28) (xy 110.49 81.28)
+			(xy 99.06 81.28) (xy 110.49 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1673,7 +1763,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 142.24) (xy 194.31 142.24)
+			(xy 180.34 142.24) (xy 196.85 142.24)
 		)
 		(stroke
 			(width 0)
@@ -1690,6 +1780,26 @@
 			(type default)
 		)
 		(uuid "cf531fd9-6169-49a9-893c-94c1b1e54372")
+	)
+	(wire
+		(pts
+			(xy 196.85 147.32) (xy 199.39 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d153fd62-34ae-4146-b380-9e3aafdf3713")
+	)
+	(wire
+		(pts
+			(xy 199.39 132.08) (xy 199.39 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6903cc3-b20c-4462-bcf4-ac35a1eb301d")
 	)
 	(wire
 		(pts
@@ -1710,6 +1820,16 @@
 			(type default)
 		)
 		(uuid "d8984e3c-c792-42ca-845c-bc9febe1ea1b")
+	)
+	(wire
+		(pts
+			(xy 107.95 96.52) (xy 107.95 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d926d23a-3e42-492c-8200-bb0307db43ad")
 	)
 	(wire
 		(pts
@@ -1753,6 +1873,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 142.24) (xy 212.09 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea96f3b3-7457-499a-ab4b-b2f37b1e30c8")
+	)
+	(wire
+		(pts
 			(xy 147.32 86.36) (xy 147.32 101.6)
 		)
 		(stroke
@@ -1783,7 +1913,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 111.76) (xy 127 111.76)
+			(xy 99.06 111.76) (xy 127 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1793,7 +1923,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 35.56) (xy 118.11 35.56)
+			(xy 99.06 35.56) (xy 118.11 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1832,7 +1962,7 @@
 		(uuid "fd9e8df9-9e1d-4909-8ee0-5c85526f8193")
 	)
 	(label "R6"
-		(at 102.87 111.76 0)
+		(at 100.33 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1842,7 +1972,7 @@
 		(uuid "363c0e4d-8b8a-4305-bee5-817fd48b893e")
 	)
 	(label "R3"
-		(at 102.87 66.04 0)
+		(at 100.33 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1852,7 +1982,7 @@
 		(uuid "622940e6-c598-45fe-8c14-bfe0f9da3510")
 	)
 	(label "R1"
-		(at 102.87 35.56 0)
+		(at 100.33 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1862,7 +1992,7 @@
 		(uuid "66b2523b-85f8-4b6d-ab0c-4bc1505d9683")
 	)
 	(label "R2"
-		(at 102.87 50.8 0)
+		(at 100.33 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1872,7 +2002,7 @@
 		(uuid "6bea026a-ff96-40ba-bf7b-1c147bdf4bb2")
 	)
 	(label "R4"
-		(at 102.87 81.28 0)
+		(at 100.33 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1882,7 +2012,7 @@
 		(uuid "b438d18a-7094-4a5d-8a37-2da0190523a7")
 	)
 	(label "R8"
-		(at 102.87 142.24 0)
+		(at 100.33 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1892,7 +2022,7 @@
 		(uuid "cfcaaba0-4369-40c0-8e61-301dccf75005")
 	)
 	(label "R7"
-		(at 102.87 127 0)
+		(at 100.33 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1902,7 +2032,7 @@
 		(uuid "d422205d-e3e0-4bca-8244-6c6ff6d07015")
 	)
 	(label "R5"
-		(at 102.87 96.52 0)
+		(at 100.33 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1913,7 +2043,7 @@
 	)
 	(hierarchical_label "CH2"
 		(shape input)
-		(at 93.98 50.8 180)
+		(at 91.44 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1924,7 +2054,7 @@
 	)
 	(hierarchical_label "CH3"
 		(shape input)
-		(at 93.98 66.04 180)
+		(at 91.44 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1935,7 +2065,7 @@
 	)
 	(hierarchical_label "CH6"
 		(shape input)
-		(at 93.98 111.76 180)
+		(at 91.44 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1946,7 +2076,7 @@
 	)
 	(hierarchical_label "CH1"
 		(shape input)
-		(at 93.98 35.56 180)
+		(at 91.44 35.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1957,7 +2087,7 @@
 	)
 	(hierarchical_label "CH4"
 		(shape input)
-		(at 93.98 81.28 180)
+		(at 91.44 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1968,7 +2098,7 @@
 	)
 	(hierarchical_label "CH8"
 		(shape input)
-		(at 93.98 142.24 180)
+		(at 91.44 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1979,7 +2109,7 @@
 	)
 	(hierarchical_label "CH7"
 		(shape input)
-		(at 93.98 127 180)
+		(at 91.44 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1990,7 +2120,7 @@
 	)
 	(hierarchical_label "CH5"
 		(shape input)
-		(at 93.98 96.52 180)
+		(at 91.44 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2168,166 +2298,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 97.79 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "13d0fe51-42f0-40c1-8565-9120fe5f3214")
-		(property "Reference" "R19"
-			(at 97.79 90.17 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 97.79 92.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 98.298 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 97.79 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7250f8c3-383f-4560-bf71-3986a7ccc132")
-		)
-		(pin "2"
-			(uuid "4b098461-fdf3-4bb7-b9fe-5c81f2ace0a6")
-		)
-		(instances
-			(project "clock_v2"
-				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 97.79 127 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2439e187-22b5-4391-aef1-c5a8f0bde7d5")
-		(property "Reference" "R21"
-			(at 97.79 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 97.79 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 128.778 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 97.79 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4488102-5a6f-4710-9543-770e79026256")
-		)
-		(pin "2"
-			(uuid "d7aa172a-dc8a-41b1-a8bb-ebca09d9a908")
-		)
-		(instances
-			(project "clock_v2"
-				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED_Small")
 		(at 162.56 144.78 90)
 		(mirror x)
@@ -2490,86 +2460,6 @@
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
 					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 97.79 81.28 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2acf388c-f93d-4694-947c-ced83d7222f4")
-		(property "Reference" "R18"
-			(at 97.79 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 97.79 77.47 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 83.058 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 97.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50575129-42f2-4e76-b42e-77eaf2697ccb")
-		)
-		(pin "2"
-			(uuid "98885627-8e6d-45e3-924f-b684603ca1c2")
-		)
-		(instances
-			(project "clock_v2"
-				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -2980,6 +2870,17 @@
 				)
 			)
 		)
+		(property "src" "https://www.lcsc.com/product-detail/C2286.html"
+			(at 127 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "54c5f4c6-90ed-46a6-8425-39ac63e480f5")
 		)
@@ -2990,6 +2891,90 @@
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
 					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 196.85 129.54 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5adf7aaa-bce5-493a-a867-3275241eadec")
+		(property "Reference" "D58"
+			(at 195.58 135.636 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_Small"
+			(at 188.722 137.668 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 196.85 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 196.85 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2475febe-3052-4cce-b0de-c2092fb82e8b")
+		)
+		(pin "1"
+			(uuid "b5ab68a6-5bf3-40dc-ad69-6b5a1b1d497b")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -3074,6 +3059,97 @@
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
 					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "646ec7ed-266c-42ee-801b-dab03e86e27a")
+		(property "Reference" "R22"
+			(at 95.25 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 128.778 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82b12017-c4ff-42ea-ae12-97db51b56c7b")
+		)
+		(pin "2"
+			(uuid "35055632-5f48-4fe4-ac69-c346a84da2f7")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -3332,6 +3408,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 95.25 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74ae5b11-e813-46f3-bb9c-4f0181c6a7b3")
+		(property "Reference" "R21"
+			(at 95.25 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "118c6496-4a99-42fa-a43b-2a533c68d706")
+		)
+		(pin "2"
+			(uuid "6f08e49a-b246-41fd-92e8-17e791604e7e")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED_Small")
 		(at 162.56 114.3 90)
 		(mirror x)
@@ -3417,7 +3584,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 97.79 35.56 90)
+		(at 95.25 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3426,9 +3593,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "81c6e98b-5023-4834-a0b3-fd7b58e6d074")
-		(property "Reference" "R16"
-			(at 97.79 29.21 90)
+		(uuid "796abfc4-5bb8-42ec-b7f9-5f41681ed7ef")
+		(property "Reference" "R23"
+			(at 95.25 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3437,8 +3604,8 @@
 				)
 			)
 		)
-		(property "Value" "50R"
-			(at 97.79 31.75 90)
+		(property "Value" "30"
+			(at 95.25 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3448,7 +3615,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 37.338 90)
+			(at 95.25 144.018 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3459,7 +3626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 35.56 0)
+			(at 95.25 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3470,7 +3637,200 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 97.79 35.56 0)
+			(at 95.25 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbb8a416-da56-44d7-83ea-0524889484d4")
+		)
+		(pin "2"
+			(uuid "4e733f10-376f-457a-80d4-2517d706c91f")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bf7a721-c0fc-46df-a7d2-c8dd50c2debe")
+		(property "Reference" "R19"
+			(at 95.25 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 83.058 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5282a2ee-88df-436d-a301-2aaa37299949")
+		)
+		(pin "2"
+			(uuid "33c63bfd-15db-499d-8d01-24afe8d6d4f2")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81c6e98b-5023-4834-a0b3-fd7b58e6d074")
+		(property "Reference" "R16"
+			(at 95.25 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 37.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3496,8 +3856,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 97.79 50.8 90)
+		(lib_id "Device:LED_Small")
+		(at 196.85 144.78 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3505,30 +3866,33 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ab31d29-0b97-494a-86c1-70bdfb0f8851")
-		(property "Reference" "R3"
-			(at 97.79 44.45 90)
+		(uuid "8b37ddc3-893e-4dbf-8c60-d757eca0eafe")
+		(property "Reference" "D59"
+			(at 195.58 150.876 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "50R"
-			(at 97.79 46.99 90)
+		(property "Value" "LED_Small"
+			(at 188.722 152.908 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 52.578 90)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 196.85 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3539,7 +3903,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 50.8 0)
+			(at 196.85 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3549,8 +3913,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 97.79 50.8 0)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 196.85 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3559,97 +3923,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "1"
-			(uuid "f2e1de03-9d71-428c-9b3b-4aba30d77c91")
 		)
 		(pin "2"
-			(uuid "3136bb7e-06b1-4623-94f4-3abebaa7755a")
+			(uuid "60ac0408-24e7-4027-8008-3d0f541713b4")
+		)
+		(pin "1"
+			(uuid "de0d4d8b-4218-4def-b4f6-a554cb9eb0a4")
 		)
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 97.79 111.76 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8cdd9fc7-268d-4a40-b24c-e40b1a374b38")
-		(property "Reference" "R20"
-			(at 97.79 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 97.79 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 113.538 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 97.79 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6a2f82b6-d1fe-462a-a95f-34aa3a69592e")
-		)
-		(pin "2"
-			(uuid "932aad51-08e2-4b3f-9794-f5454bbd438b")
-		)
-		(instances
-			(project "clock_v2"
-				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R20")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -3986,6 +4270,97 @@
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
 					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc8dc81f-6f6b-4f2d-ae61-29df47146ba2")
+		(property "Reference" "R18"
+			(at 95.25 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 67.818 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd248b7d-b656-4770-b876-2f2bcaf3d74b")
+		)
+		(pin "2"
+			(uuid "41aa9760-f02f-4442-8b10-88cbccebbbbc")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4412,86 +4787,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 97.79 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d2ff4a9b-d36f-41bb-953c-b498d764aaf3")
-		(property "Reference" "R22"
-			(at 97.79 135.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "50R"
-			(at 97.79 138.43 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 144.018 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 97.79 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93168354-a314-4d25-b834-fbb0c4ba64d9")
-		)
-		(pin "2"
-			(uuid "5a5d694c-1b70-448a-a073-c4263edd2aa6")
-		)
-		(instances
-			(project "clock_v2"
-				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED_Small")
 		(at 144.78 114.3 90)
 		(mirror x)
@@ -4654,6 +4949,97 @@
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
 					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95.25 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8aab067-5bc7-4a72-84fb-cd51b2ae0c7c")
+		(property "Reference" "R20"
+			(at 95.25 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30"
+			(at 95.25 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 95.25 98.298 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74af87bd-7ce1-403c-be2c-a3acbfd6e71f")
+		)
+		(pin "2"
+			(uuid "bd3b17e8-4c07-4dbe-9b59-70ede7e3be3d")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -4913,7 +5299,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 97.79 66.04 90)
+		(at 95.25 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4922,9 +5308,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f9a5e2cc-a50d-4655-8859-50a9dda9abaf")
+		(uuid "efce14ac-f303-4c82-a323-c407c1d07c60")
 		(property "Reference" "R17"
-			(at 97.79 59.69 90)
+			(at 95.25 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4933,8 +5319,8 @@
 				)
 			)
 		)
-		(property "Value" "50R"
-			(at 97.79 62.23 90)
+		(property "Value" "30"
+			(at 95.25 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4944,7 +5330,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 97.79 67.818 90)
+			(at 95.25 52.578 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +5341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 66.04 0)
+			(at 95.25 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,7 +5352,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 97.79 66.04 0)
+			(at 95.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "src" "https://www.lcsc.com/product-detail/C138007.html"
+			(at 95.25 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4977,10 +5374,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e365ba48-3167-4093-ac06-6a27dcaf77c6")
+			(uuid "eae3fe72-a8fa-4057-ba3d-52000af7e182")
 		)
 		(pin "2"
-			(uuid "2c8f514d-70ec-4281-b208-8efb769d8d63")
+			(uuid "0d7c3b92-6550-4acc-be7f-2419a4986464")
 		)
 		(instances
 			(project "clock_v2"
