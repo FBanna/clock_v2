@@ -360,6 +360,16 @@
 		)
 		(uuid "09873319-243f-4e98-a900-8e8deb61364f")
 	)
+	(text "CHARGING"
+		(exclude_from_sim no)
+		(at 192.278 103.632 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "21d153ff-04c5-41d8-b7bf-e136156bb072")
+	)
 	(text "HOURS\n"
 		(exclude_from_sim no)
 		(at 134.112 26.924 0)
@@ -370,9 +380,39 @@
 		)
 		(uuid "2861cf7c-0967-43f8-a160-c5e19c585b89")
 	)
+	(text "LOW-POWER"
+		(exclude_from_sim no)
+		(at 192.278 118.872 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4e128ee9-9d21-4910-84b3-af2d6d87d5f5")
+	)
+	(text "NO-USB"
+		(exclude_from_sim no)
+		(at 192.278 88.392 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "53eaeadc-985c-434b-aafc-324bf47589a0")
+	)
 	(text "COLON"
 		(exclude_from_sim no)
-		(at 197.104 116.332 0)
+		(at 191.262 145.288 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "92029022-df1b-4c96-83bc-36b1ee893c3f")
+	)
+	(text "COLON"
+		(exclude_from_sim no)
+		(at 191.008 130.048 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -402,6 +442,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03632145-9667-466e-8330-5a6b03025152")
+	)
+	(junction
+		(at 199.39 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08d7fb35-3c79-4eff-b3c4-cbd6d0b93506")
 	)
 	(junction
 		(at 127 127)
@@ -512,6 +558,12 @@
 		(uuid "507e6ef2-32b0-435f-b5d0-15f38d7afb80")
 	)
 	(junction
+		(at 196.85 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54398e97-2e3d-4721-8e08-a2fffe07ec64")
+	)
+	(junction
 		(at 165.1 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -528,6 +580,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5592ba53-145d-4fa4-a5f7-1bc4acaea51f")
+	)
+	(junction
+		(at 199.39 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62fc4591-bb87-44ba-9dcd-547298ad48c5")
 	)
 	(junction
 		(at 162.56 50.8)
@@ -564,6 +622,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "86c23203-7427-4fbe-b137-fbc2166107f3")
+	)
+	(junction
+		(at 199.39 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88e3f4b6-97ce-4d1c-b7e0-7e912bc745bf")
 	)
 	(junction
 		(at 147.32 132.08)
@@ -738,6 +802,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "decfecdc-9168-4c21-86e3-931479de5c0a")
+	)
+	(junction
+		(at 196.85 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e52a367b-e158-4f12-b6d9-a14744a856ec")
+	)
+	(junction
+		(at 196.85 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7e83d1a-7553-4f21-9c06-90994c1ee468")
 	)
 	(junction
 		(at 182.88 147.32)
@@ -1073,6 +1149,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 86.36) (xy 199.39 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3530d148-3a63-4042-8725-aa5bb24c780a")
+	)
+	(wire
+		(pts
 			(xy 162.56 116.84) (xy 165.1 116.84)
 		)
 		(stroke
@@ -1113,7 +1199,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 81.28) (xy 194.31 81.28)
+			(xy 162.56 81.28) (xy 196.85 81.28)
 		)
 		(stroke
 			(width 0)
@@ -1233,16 +1319,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 111.76) (xy 194.31 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5032c4a2-6cf0-4459-8c01-56a1a81f8bce")
-	)
-	(wire
-		(pts
 			(xy 127 147.32) (xy 129.54 147.32)
 		)
 		(stroke
@@ -1250,6 +1326,16 @@
 			(type default)
 		)
 		(uuid "535e785b-237b-4141-bc84-b6f3bcc58839")
+	)
+	(wire
+		(pts
+			(xy 180.34 111.76) (xy 196.85 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "547b9c70-9ad2-476e-a8a9-2aae73a8e570")
 	)
 	(wire
 		(pts
@@ -1323,6 +1409,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 81.28) (xy 212.09 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641fb5e9-16f3-449f-aafd-5215df1260f5")
+	)
+	(wire
+		(pts
 			(xy 127 101.6) (xy 129.54 101.6)
 		)
 		(stroke
@@ -1350,6 +1446,16 @@
 			(type default)
 		)
 		(uuid "674fdd6e-27c9-4c7d-aca5-a1345427cc30")
+	)
+	(wire
+		(pts
+			(xy 196.85 116.84) (xy 199.39 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67bab68b-4f18-4a47-935b-57572aaab666")
 	)
 	(wire
 		(pts
@@ -1473,6 +1579,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 101.6) (xy 199.39 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8223e971-a67b-437b-91cb-b30157bdf25d")
+	)
+	(wire
+		(pts
 			(xy 162.56 101.6) (xy 165.1 101.6)
 		)
 		(stroke
@@ -1553,6 +1669,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 96.52) (xy 212.09 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "899846eb-a9b9-49b5-b5f7-e403670f463c")
+	)
+	(wire
+		(pts
 			(xy 129.54 151.13) (xy 118.11 151.13)
 		)
 		(stroke
@@ -1593,13 +1719,23 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 120.65) (xy 199.39 132.08)
+			(xy 199.39 116.84) (xy 199.39 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9c7699b3-0ec8-43b8-8f42-2c5f41ca7d7d")
+	)
+	(wire
+		(pts
+			(xy 180.34 96.52) (xy 196.85 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df363a9-5bbd-4be7-bd54-6cf3761f10ff")
 	)
 	(wire
 		(pts
@@ -1623,6 +1759,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 86.36) (xy 199.39 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb1f93c-3d9e-4a6a-b487-71635a421b17")
+	)
+	(wire
+		(pts
 			(xy 115.57 153.67) (xy 115.57 50.8)
 		)
 		(stroke
@@ -1630,16 +1776,6 @@
 			(type default)
 		)
 		(uuid "a2e21819-1440-4b70-b974-5c49bf7e05fc")
-	)
-	(wire
-		(pts
-			(xy 180.34 96.52) (xy 194.31 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6e612a6-ef8f-4819-ab6c-f5d0e2184df1")
 	)
 	(wire
 		(pts
@@ -1683,6 +1819,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 74.93) (xy 199.39 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2808955-918f-49a8-9ee4-d7b70dfb922d")
+	)
+	(wire
+		(pts
 			(xy 182.88 27.94) (xy 182.88 40.64)
 		)
 		(stroke
@@ -1710,6 +1856,26 @@
 			(type default)
 		)
 		(uuid "bdfee7af-0baa-4a26-8fb5-e9728cb3e77f")
+	)
+	(wire
+		(pts
+			(xy 199.39 101.6) (xy 199.39 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c06601d3-e921-465b-a3d2-84c44ecc1c1a")
+	)
+	(wire
+		(pts
+			(xy 196.85 111.76) (xy 212.09 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1422b24-b6ed-42b3-a57d-d4541c134e9d")
 	)
 	(wire
 		(pts
@@ -2141,7 +2307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0746696a-3aaa-40ff-9060-3cc6b72b2259")
-		(property "Reference" "D24"
+		(property "Reference" "D9"
 			(at 143.51 74.676 90)
 			(hide yes)
 			(show_name no)
@@ -2207,7 +2373,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D24")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -2225,7 +2391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b622505-2004-46bb-9f87-8cea80dc0656")
-		(property "Reference" "D51"
+		(property "Reference" "D22"
 			(at 179.07 44.196 90)
 			(hide yes)
 			(show_name no)
@@ -2291,7 +2457,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D51")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -2309,7 +2475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2795ca9f-cc34-434e-a47d-c222ccd4ac40")
-		(property "Reference" "D43"
+		(property "Reference" "D21"
 			(at 161.29 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -2375,7 +2541,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D43")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -2393,7 +2559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a173053-5d0a-4866-819d-d670730260e7")
-		(property "Reference" "D11"
+		(property "Reference" "D3"
 			(at 125.73 89.916 90)
 			(hide yes)
 			(show_name no)
@@ -2459,7 +2625,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D11")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -2477,7 +2643,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c90d7cb-c99b-407a-9f39-81220fea1137")
-		(property "Reference" "D12"
+		(property "Reference" "D4"
 			(at 125.73 105.156 90)
 			(hide yes)
 			(show_name no)
@@ -2543,7 +2709,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D12")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -2561,7 +2727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30cecd5a-860f-48c6-8e64-26ebf40d14e3")
-		(property "Reference" "D15"
+		(property "Reference" "D7"
 			(at 125.73 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -2627,7 +2793,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D15")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -2645,7 +2811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d80743c-99a0-48f0-b5ae-239102a006b7")
-		(property "Reference" "D56"
+		(property "Reference" "D27"
 			(at 179.07 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -2711,7 +2877,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D56")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -2729,7 +2895,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3df5e389-d4b3-4fc3-b28c-fab08f8d38f3")
-		(property "Reference" "D55"
+		(property "Reference" "D26"
 			(at 179.07 120.396 90)
 			(hide yes)
 			(show_name no)
@@ -2795,7 +2961,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D55")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -2813,7 +2979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "518cc9ab-27a4-4bbe-b039-8f16f132fae8")
-		(property "Reference" "D9"
+		(property "Reference" "D1"
 			(at 125.73 59.436 90)
 			(hide yes)
 			(show_name no)
@@ -2890,7 +3056,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D9")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -2908,7 +3074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5adf7aaa-bce5-493a-a867-3275241eadec")
-		(property "Reference" "D58"
+		(property "Reference" "D32"
 			(at 195.58 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -2974,7 +3140,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D58")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -2992,7 +3158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c776e13-41de-4f14-8c88-cb8b1c07b833")
-		(property "Reference" "D10"
+		(property "Reference" "D2"
 			(at 125.73 74.676 90)
 			(hide yes)
 			(show_name no)
@@ -3058,7 +3224,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D10")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3076,7 +3242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "646ec7ed-266c-42ee-801b-dab03e86e27a")
-		(property "Reference" "R22"
+		(property "Reference" "R17"
 			(at 95.25 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3149,7 +3315,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R22")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -3167,7 +3333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6de7853b-b1a3-43b0-a478-a222ed603df8")
-		(property "Reference" "D37"
+		(property "Reference" "D15"
 			(at 161.29 44.196 90)
 			(hide yes)
 			(show_name no)
@@ -3233,7 +3399,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D37")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -3251,7 +3417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e33117b-6004-49f4-8ba0-94bb11e11210")
-		(property "Reference" "D39"
+		(property "Reference" "D17"
 			(at 161.29 89.916 90)
 			(hide yes)
 			(show_name no)
@@ -3317,7 +3483,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D39")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -3335,7 +3501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7150b1b0-d9b8-45b4-9d7e-a57b9229ee58")
-		(property "Reference" "D57"
+		(property "Reference" "D28"
 			(at 179.07 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -3401,7 +3567,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D57")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -3419,7 +3585,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74ae5b11-e813-46f3-bb9c-4f0181c6a7b3")
-		(property "Reference" "R21"
+		(property "Reference" "R16"
 			(at 95.25 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3658,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R21")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -3510,7 +3676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7545d0c0-946e-4fb2-b736-44bbda776894")
-		(property "Reference" "D41"
+		(property "Reference" "D19"
 			(at 161.29 120.396 90)
 			(hide yes)
 			(show_name no)
@@ -3576,7 +3742,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D41")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -3594,7 +3760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "796abfc4-5bb8-42ec-b7f9-5f41681ed7ef")
-		(property "Reference" "R23"
+		(property "Reference" "R18"
 			(at 95.25 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3667,7 +3833,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R23")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3685,7 +3851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bf7a721-c0fc-46df-a7d2-c8dd50c2debe")
-		(property "Reference" "R19"
+		(property "Reference" "R14"
 			(at 95.25 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3758,7 +3924,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R19")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -3776,7 +3942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81c6e98b-5023-4834-a0b3-fd7b58e6d074")
-		(property "Reference" "R16"
+		(property "Reference" "R11"
 			(at 95.25 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3849,7 +4015,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R16")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -3867,7 +4033,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b37ddc3-893e-4dbf-8c60-d757eca0eafe")
-		(property "Reference" "D59"
+		(property "Reference" "D33"
 			(at 195.58 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -3933,7 +4099,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D59")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -3951,7 +4117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e2bdf78-30f5-4e4c-8fa5-f1adce43efee")
-		(property "Reference" "D38"
+		(property "Reference" "D16"
 			(at 161.29 59.436 90)
 			(hide yes)
 			(show_name no)
@@ -4017,7 +4183,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D38")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -4035,7 +4201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b03de39-fe4a-48ab-a854-03400c3c70a9")
-		(property "Reference" "D54"
+		(property "Reference" "D25"
 			(at 179.07 105.156 90)
 			(hide yes)
 			(show_name no)
@@ -4101,7 +4267,91 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D54")
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 196.85 83.82 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a634c6f9-820f-44ed-9d65-1a762df8f9c0")
+		(property "Reference" "D29"
+			(at 195.58 89.916 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_Small"
+			(at 188.722 91.948 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 196.85 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 196.85 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ee3ed4a8-fdb1-4362-8c7d-0dd698ddcc47")
+		)
+		(pin "1"
+			(uuid "7c86d27c-e6ee-471b-b0b5-f5b4552323a3")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -4119,7 +4369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa4fd199-0e86-439f-99de-622eaab7cfe8")
-		(property "Reference" "D42"
+		(property "Reference" "D20"
 			(at 161.29 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -4185,7 +4435,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D42")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -4203,7 +4453,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b49294cf-d3d4-43b4-8880-0896f00af9b7")
-		(property "Reference" "D23"
+		(property "Reference" "D8"
 			(at 143.51 44.196 90)
 			(hide yes)
 			(show_name no)
@@ -4269,7 +4519,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D23")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4287,7 +4537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc8dc81f-6f6b-4f2d-ae61-29df47146ba2")
-		(property "Reference" "R18"
+		(property "Reference" "R13"
 			(at 95.25 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4360,7 +4610,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R18")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -4378,7 +4628,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2618d83-0018-4c89-8571-77d0b0971d61")
-		(property "Reference" "D13"
+		(property "Reference" "D5"
 			(at 125.73 120.396 90)
 			(hide yes)
 			(show_name no)
@@ -4444,7 +4694,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D13")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -4462,7 +4712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4a276d8-8e3c-4942-aa15-cdfe58b40ab8")
-		(property "Reference" "D52"
+		(property "Reference" "D23"
 			(at 179.07 59.436 90)
 			(hide yes)
 			(show_name no)
@@ -4528,7 +4778,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D52")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -4546,7 +4796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7defa2b-0481-4d92-bde6-9f033179359a")
-		(property "Reference" "D26"
+		(property "Reference" "D11"
 			(at 143.51 105.156 90)
 			(hide yes)
 			(show_name no)
@@ -4612,7 +4862,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D26")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -4630,7 +4880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c9f267ff-e193-4d66-af31-46139d8c7d1c")
-		(property "Reference" "D28"
+		(property "Reference" "D13"
 			(at 143.51 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -4696,7 +4946,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D28")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -4714,7 +4964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce8b2809-127d-4928-962f-6d5f90586dca")
-		(property "Reference" "D53"
+		(property "Reference" "D24"
 			(at 179.07 74.676 90)
 			(hide yes)
 			(show_name no)
@@ -4780,7 +5030,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D53")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -4798,7 +5048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d31c701c-9c5a-4f8e-9d5d-0d936a738ba9")
-		(property "Reference" "D27"
+		(property "Reference" "D12"
 			(at 143.51 120.396 90)
 			(hide yes)
 			(show_name no)
@@ -4864,7 +5114,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D27")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -4882,7 +5132,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4a05d87-a8ad-40b0-8597-865d187ff3db")
-		(property "Reference" "D29"
+		(property "Reference" "D14"
 			(at 143.51 150.876 90)
 			(hide yes)
 			(show_name no)
@@ -4948,7 +5198,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D29")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -4966,7 +5216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8aab067-5bc7-4a72-84fb-cd51b2ae0c7c")
-		(property "Reference" "R20"
+		(property "Reference" "R15"
 			(at 95.25 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5039,7 +5289,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R20")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -5057,7 +5307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e1e36341-1758-4d9c-a701-1fe82eee3d8b")
-		(property "Reference" "D40"
+		(property "Reference" "D18"
 			(at 161.29 105.156 90)
 			(hide yes)
 			(show_name no)
@@ -5123,7 +5373,91 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D40")
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 196.85 99.06 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2771409-b26f-46b6-89c6-09b5eb7cea52")
+		(property "Reference" "D30"
+			(at 195.58 105.156 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_Small"
+			(at 188.722 107.188 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 196.85 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 196.85 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f18c1f50-0f80-4021-ba6f-3ae786f11525")
+		)
+		(pin "1"
+			(uuid "8879b695-0b2f-499e-ad93-2b855e2eb833")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -5141,7 +5475,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3c2f83a-88f1-4c09-b7b3-51c527b168aa")
-		(property "Reference" "D14"
+		(property "Reference" "D6"
 			(at 125.73 135.636 90)
 			(hide yes)
 			(show_name no)
@@ -5207,7 +5541,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D14")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -5225,7 +5559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5fdfa86-a0cd-4657-a56d-ca352f163693")
-		(property "Reference" "D25"
+		(property "Reference" "D10"
 			(at 143.51 89.916 90)
 			(hide yes)
 			(show_name no)
@@ -5291,7 +5625,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "D25")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -5309,7 +5643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efce14ac-f303-4c82-a323-c407c1d07c60")
-		(property "Reference" "R17"
+		(property "Reference" "R12"
 			(at 95.25 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5382,7 +5716,91 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R17")
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED_Small")
+		(at 196.85 114.3 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd15b94c-65fb-44da-b548-3b3fd2c6cc1d")
+		(property "Reference" "D31"
+			(at 195.58 120.396 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED_Small"
+			(at 188.722 122.428 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 196.85 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 196.85 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "553c9874-71e8-4d76-b1e0-af36d45658ab")
+		)
+		(pin "1"
+			(uuid "c54142a1-6a6e-4638-a87b-ba1622921a90")
+		)
+		(instances
+			(project "clock_v2"
+				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
+					(reference "D31")
 					(unit 1)
 				)
 			)
