@@ -2331,7 +2331,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -2415,7 +2415,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -2499,7 +2499,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -2583,7 +2583,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -2667,7 +2667,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -2751,7 +2751,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -2835,7 +2835,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -2919,7 +2919,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -3003,7 +3003,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -3098,7 +3098,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 196.85 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -3182,7 +3182,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -3242,7 +3242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "646ec7ed-266c-42ee-801b-dab03e86e27a")
-		(property "Reference" "R17"
+		(property "Reference" "R20"
 			(at 95.25 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3315,7 +3315,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R17")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -3357,7 +3357,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -3441,7 +3441,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -3525,7 +3525,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -3585,7 +3585,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74ae5b11-e813-46f3-bb9c-4f0181c6a7b3")
-		(property "Reference" "R16"
+		(property "Reference" "R19"
 			(at 95.25 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3658,7 +3658,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R16")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -3700,7 +3700,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -3760,7 +3760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "796abfc4-5bb8-42ec-b7f9-5f41681ed7ef")
-		(property "Reference" "R18"
+		(property "Reference" "R21"
 			(at 95.25 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,7 +3833,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R18")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -3851,7 +3851,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bf7a721-c0fc-46df-a7d2-c8dd50c2debe")
-		(property "Reference" "R14"
+		(property "Reference" "R17"
 			(at 95.25 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3924,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R14")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -3942,7 +3942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81c6e98b-5023-4834-a0b3-fd7b58e6d074")
-		(property "Reference" "R11"
+		(property "Reference" "R14"
 			(at 95.25 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4015,7 +4015,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R11")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -4057,7 +4057,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 196.85 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -4141,7 +4141,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4225,7 +4225,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -4309,7 +4309,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 196.85 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -4393,7 +4393,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -4477,7 +4477,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -4537,7 +4537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc8dc81f-6f6b-4f2d-ae61-29df47146ba2")
-		(property "Reference" "R13"
+		(property "Reference" "R16"
 			(at 95.25 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4610,7 +4610,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R13")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -4652,7 +4652,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -4736,7 +4736,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +4820,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -4904,7 +4904,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -4988,7 +4988,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 180.34 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5072,7 +5072,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -5156,7 +5156,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -5216,7 +5216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8aab067-5bc7-4a72-84fb-cd51b2ae0c7c")
-		(property "Reference" "R15"
+		(property "Reference" "R18"
 			(at 95.25 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5289,7 +5289,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R15")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -5331,7 +5331,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 162.56 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -5415,7 +5415,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 196.85 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -5499,7 +5499,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 127 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5583,7 +5583,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 144.78 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -5643,7 +5643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efce14ac-f303-4c82-a323-c407c1d07c60")
-		(property "Reference" "R12"
+		(property "Reference" "R15"
 			(at 95.25 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5716,7 +5716,7 @@
 		(instances
 			(project "clock_v2"
 				(path "/8fd9918c-8ef9-4f90-946d-fff3f4a7c007/a61d2e26-d31f-480e-91d5-bdf32e32eedb"
-					(reference "R12")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -5758,7 +5758,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 196.85 114.3 90)
 			(hide yes)
 			(show_name no)
