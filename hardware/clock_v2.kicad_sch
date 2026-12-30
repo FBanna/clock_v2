@@ -6041,7 +6041,7 @@
 		(uuid "b23da2e3-d86f-48b7-ab72-cd65c6f08134")
 	)
 	(junction
-		(at 320.04 133.35)
+		(at 318.77 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1aaf803-ce4e-4847-a72f-55f9685b85a9")
@@ -6366,7 +6366,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 132.08) (xy 320.04 133.35)
+			(xy 318.77 132.08) (xy 318.77 133.35)
 		)
 		(stroke
 			(width 0)
@@ -7886,7 +7886,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 123.19) (xy 320.04 124.46)
+			(xy 318.77 123.19) (xy 318.77 124.46)
 		)
 		(stroke
 			(width 0)
@@ -9097,7 +9097,7 @@
 				)
 			)
 		)
-		(property "Value" "13pF"
+		(property "Value" "15pF"
 			(at 112.776 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13843,6 +13843,17 @@
 				)
 			)
 		)
+		(property "lcsc" "https://www.lcsc.com/product-detail/C32346.html"
+			(at 128.27 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1d7c5f2b-c6bb-413e-b5ee-a44686ca96b4")
 		)
@@ -14319,7 +14330,7 @@
 				)
 			)
 		)
-		(property "Value" "13pF"
+		(property "Value" "15pF"
 			(at 112.522 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14353,6 +14364,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "https://www.lcsc.com/product-detail/C106997.html"
+			(at 116.84 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14635,7 +14657,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 320.04 123.19 0)
+		(at 318.77 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14646,7 +14668,7 @@
 		(fields_autoplaced yes)
 		(uuid "b244f7c8-80dc-4865-a904-062f5b36124c")
 		(property "Reference" "#PWR033"
-			(at 320.04 127 0)
+			(at 318.77 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14657,7 +14679,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 320.04 118.11 0)
+			(at 318.77 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14667,7 +14689,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 123.19 0)
+			(at 318.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14678,7 +14700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 123.19 0)
+			(at 318.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14689,7 +14711,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 320.04 123.19 0)
+			(at 318.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14780,6 +14802,17 @@
 		)
 		(property "recommended" "GRM219R60J476ME44"
 			(at 352.044 49.276 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "lcsc" "https://www.lcsc.com/product-detail/C16780.html"
+			(at 337.82 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16433,7 +16466,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 320.04 128.27 0)
+		(at 318.77 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16443,7 +16476,7 @@
 		(dnp no)
 		(uuid "f814935b-8eee-43f6-a7a4-ea24e98d613c")
 		(property "Reference" "R6"
-			(at 315.214 128.27 90)
+			(at 313.944 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16453,7 +16486,7 @@
 			)
 		)
 		(property "Value" "634k"
-			(at 317.754 128.27 90)
+			(at 316.484 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16463,7 +16496,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 318.262 128.27 90)
+			(at 316.992 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16474,7 +16507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 128.27 0)
+			(at 318.77 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16485,7 +16518,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 320.04 128.27 0)
+			(at 318.77 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16496,7 +16529,7 @@
 			)
 		)
 		(property "lcsc" "https://www.lcsc.com/product-detail/C56321670.html"
-			(at 320.04 128.27 90)
+			(at 318.77 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
